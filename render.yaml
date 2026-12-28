@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: outletiq-bdm-copilot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATA_DIR
+        value: /app/data
+      - key: DB_PATH
+        value: /app/backend/outletiq.db

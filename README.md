@@ -1,5 +1,7 @@
 # OutletIQ — BDM Field Sales Copilot
 
+> **Live Demo (HTTPS):** https://wood-downtown-acts-heated.trycloudflare.com *(temporary quick tunnel — active while host PC is online; see [Quick Start](#7-quick-start-one-command) for permanent one-command/Docker deploy)*
+
 A mobile-first, production-quality web application for an Apple iPhone distribution business operating across **Tamil Nadu, India** (~800 retail outlets across 12 territories managed by 12 BDMs).
 
 OutletIQ is built **BDM-first**: it answers four daily questions in under 30 seconds before every store visit:
